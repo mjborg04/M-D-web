@@ -1,16 +1,26 @@
-# React + Vite
+# M&D Soluções Elétricas & Segurança
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Site institucional da M&D Soluções, empresa de segurança eletrônica
+e suporte técnico em Sorocaba/SP.
 
-Currently, two official plugins are available:
+## Serviços
+- Instalação de câmeras de segurança (CFTV)
+- Sistemas de alarme
+- Cerca elétrica
+- Fechaduras elétricas
+- Manutenção de computadores e notebooks
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tecnologias
+- React
+- Vite
+- Bootstrap
 
-## React Compiler
+## Como rodar o projeto
+\`\`\`bash
+npm install
+npm run dev
+\`\`\`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Contato
+WhatsApp: (15) 98102-6128
+Atendimento em Sorocaba/SP, de segunda a sexta, das 8h às 18h.
