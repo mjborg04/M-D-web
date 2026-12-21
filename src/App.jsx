@@ -1,5 +1,12 @@
 import "./App.css";
 import logo from "./assets/logo.jpeg";
+import cftv from "./assets/cftv.jpeg";
+import alarme from "./assets/alarme.jpg";
+import cerca from "./assets/cerca.jpg";
+import fechadura from "./assets/fechadura.jpg";
+import computadores from "./assets/computadores.jpg";
+import redes from "./assets/redes.jpg";
+import miguel from "./assets/miguel.jpeg";
 
 function App() {
   return (
@@ -190,7 +197,7 @@ function App() {
           <div className="col">
             <div className="card h-100 bg-dark bg-gradient text-white">
               <img
-                src="./src/assets/Cftv.jpeg"
+                src={cftv}
                 className="card-img-top "
                 alt="Câmeras de segurança"
               />
@@ -209,7 +216,7 @@ function App() {
           <div className="col">
             <div className="card h-100 bg-dark bg-gradient text-white">
               <img
-                src="./src/assets/alarme.jpg"
+                src={alarme}
                 className="card-img-top"
                 alt="Alarmes"
               />
@@ -228,7 +235,7 @@ function App() {
           <div className="col">
             <div className="card h-100 bg-dark bg-gradient text-white">
               <img
-                src="./src/assets/Cercaeletrica.jpg"
+                src={cerca}
                 className="card-img-top"
                 alt="Cerca elétrica"
               />
@@ -247,7 +254,7 @@ function App() {
           <div className="col">
             <div className="card h-100 bg-dark bg-gradient text-white">
               <img
-                src="./src/assets/Fechaduraeletrica.jpg"
+                src={fechadura}
                 className="card-img-top"
                 alt="Fechadura elétrica"
               />
@@ -266,7 +273,7 @@ function App() {
           <div className="col">
             <div className="card h-100 bg-dark bg-gradient text-white">
               <img
-                src="./src/assets/Computadores.jpg"
+                src={computadores}
                 className="card-img-top"
                 alt="Computadores"
               />
@@ -285,7 +292,7 @@ function App() {
           <div className="col">
             <div className="card h-100 bg-dark bg-gradient text-white">
               <img
-                src="./src/assets/servico-infraestrutura-redes.jpg"
+                src={redes}
                 className="card-img-top"
                 alt="Notebooks"
               />
@@ -379,7 +386,7 @@ function App() {
             <div className="col-12 col-md-4">
               <div className="d-flex flex-column align-items-center text-center">
                 <img
-                  src="./src/assets/Miguel.jpeg"
+                  src={miguel}
                   alt="Miguel"
                   className="footer-profile-image"
                 />
@@ -398,18 +405,13 @@ function App() {
 
               <div className="card-body d-flex  align-items-center text-center mt-4  gap-4 ">
                 <h2 className=" card2  text-black bg-warning shadow-lg rounded-3 d-flex justify-content-center">
-                  5+ Projetos realizados
+                  Sorocaba/SP
                 </h2>
                 <h2 className=" card2  text-black bg-primary shadow-lg rounded-3 d-flex justify-content-center">
-                  4.9
-                  <i
-                    className="bi bi-star-fill text-warning"
-                    aria-hidden="true"
-                  ></i>
-                  Avaliações
+                 Seg a Sex, 8h às 18h
                 </h2>
                 <h2 className=" card2  text-black bg-danger shadow-lg rounded-3 d-flex justify-content-center">
-                  24/7 Suporte
+                 Atendimento no local
                 </h2>
               </div>
             </div>
