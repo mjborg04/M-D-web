@@ -503,6 +503,7 @@ function App() {
                 <option>CFTV e Câmeras</option>
                 <option>Sistema de Alarme</option>
                 <option>Cerca Elétrica</option>
+                <option>Fechadura Elétrica </option>
                 <option>Computadores e Notebooks</option>
               </select>
             </label>
