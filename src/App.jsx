@@ -9,6 +9,30 @@ import redes from "./assets/redes.jpg";
 import miguel from "./assets/miguel.jpeg";
 
 function App() {
+  function handleContactSubmit(event) {
+    event.preventDefault();
+
+    const formData = new FormData(event.currentTarget);
+    const message = [
+      "Olá! Gostaria de solicitar um retorno.",
+      `Nome: ${String(formData.get("nome") ?? "").trim()}`,
+      `WhatsApp: ${String(formData.get("whatsapp") ?? "").trim()}`,
+      `Serviço de interesse: ${String(formData.get("servico") ?? "").trim()}`,
+      `Mensagem: ${String(formData.get("mensagem") ?? "").trim()}`,
+    ].join("\n");
+
+    const whatsappUrl = `https://wa.me/5515981026128?text=${encodeURIComponent(message)}`;
+    const whatsappWindow = window.open(
+      whatsappUrl,
+      "_blank",
+      "noopener,noreferrer",
+    );
+
+    if (!whatsappWindow) {
+      window.location.assign(whatsappUrl);
+    }
+  }
+
   return (
     /* Início do app */
     <div className="App" id="inicio">
@@ -451,21 +475,31 @@ function App() {
             </dl>
           </div>
 
-          <form className="contact-form">
+          <form className="contact-form" onSubmit={handleContactSubmit}>
             <h3>Solicitar retorno</h3>
             <div className="contact-form-row">
               <label>
                 <span>Nome</span>
-                <input type="text" placeholder="Seu nome" />
+                <input
+                  type="text"
+                  name="nome"
+                  placeholder="Seu nome"
+                  required
+                />
               </label>
               <label>
                 <span>WhatsApp</span>
-                <input type="tel" placeholder="(11) 99999-0000" />
+                <input
+                  type="tel"
+                  name="whatsapp"
+                  placeholder="(11) 99999-0000"
+                  required
+                />
               </label>
             </div>
             <label>
               <span>Serviço de interesse</span>
-              <select>
+              <select name="servico" required>
                 <option>CFTV e Câmeras</option>
                 <option>Sistema de Alarme</option>
                 <option>Cerca Elétrica</option>
@@ -476,18 +510,15 @@ function App() {
               <span>Mensagem</span>
               <textarea
                 rows="3"
+                name="mensagem"
                 placeholder="Descreva o local e o que precisa instalar ou revisar."
+                required
               ></textarea>
             </label>
             <div className="contact-form-actions">
-              <a
-                className="contact-form-button" id="orçamento"
-                href="https://wa.me/5515981026128"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+              <button className="contact-form-button" type="submit">
                 Enviar solicitação
-              </a>
+              </button>
             </div>
           </form>
         </div>
