@@ -137,8 +137,8 @@ function App() {
         </h1>
 
         <p className="mb-4 w-100 ps-3 fs-6 text-white">
-          Câmeras, alarmes, cerca elétrica, fechaduras eletrônicas e manutenção
-          de computadores e notebooks para Sorocaba e região.
+          Câmeras, alarmes, cerca elétrica, fechaduras elétricas e manutenção
+          de computadores e notebooks para Sorocaba/SP.
           <br />{" "}
           <span className="text-light ">
             Segurança e tecnologia de ponta para sua casa ou empresa.
@@ -492,7 +492,7 @@ function App() {
                 <input
                   type="tel"
                   name="whatsapp"
-                  placeholder="(11) 99999-0000"
+                  placeholder="(15) 99999-0000"
                   required
                 />
               </label>
