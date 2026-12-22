@@ -137,8 +137,8 @@ function App() {
         </h1>
 
         <p className="mb-4 w-100 ps-3 fs-6 text-white">
-          Câmeras, alarmes, cerca elétrica, fechaduras elétricas e manutenção
-          de computadores e notebooks para Sorocaba/SP.
+          Câmeras, alarmes, cerca elétrica, fechaduras elétricas e manutenção de
+          computadores e notebooks para Sorocaba/SP.
           <br />{" "}
           <span className="text-light ">
             Segurança e tecnologia de ponta para sua casa ou empresa.
@@ -239,11 +239,7 @@ function App() {
           {/* INICIO DO CARD2 */}
           <div className="col">
             <div className="card h-100 bg-dark bg-gradient text-white">
-              <img
-                src={alarme}
-                className="card-img-top"
-                alt="Alarmes"
-              />
+              <img src={alarme} className="card-img-top" alt="Alarmes" />
               <div className="card-body">
                 <h5 className="card-title"> Sistemas de Alarme</h5>
                 <p className="card-text text-secondary">
@@ -258,11 +254,7 @@ function App() {
           {/* INICIO DO CARD3 */}
           <div className="col">
             <div className="card h-100 bg-dark bg-gradient text-white">
-              <img
-                src={cerca}
-                className="card-img-top"
-                alt="Cerca elétrica"
-              />
+              <img src={cerca} className="card-img-top" alt="Cerca elétrica" />
               <div className="card-body">
                 <h5 className="card-title">Cerca Elétrica</h5>
                 <p className="card-text text-secondary">
@@ -315,11 +307,7 @@ function App() {
           {/* INICIO DO CARD6 */}
           <div className="col">
             <div className="card h-100 bg-dark bg-gradient text-white">
-              <img
-                src={redes}
-                className="card-img-top"
-                alt="Notebooks"
-              />
+              <img src={redes} className="card-img-top" alt="Notebooks" />
               <div className="card-body">
                 <h5 className="card-title">
                   Serviço de Infraestrutura de Redes
@@ -432,10 +420,10 @@ function App() {
                   Sorocaba/SP
                 </h2>
                 <h2 className=" card2  text-black bg-primary shadow-lg rounded-3 d-flex justify-content-center">
-                 Seg a Sex, 8h às 18h
+                  Seg a Sex, 8h às 18h
                 </h2>
                 <h2 className=" card2  text-black bg-danger shadow-lg rounded-3 d-flex justify-content-center">
-                 Atendimento no local
+                  Atendimento no local
                 </h2>
               </div>
             </div>
@@ -527,9 +515,7 @@ function App() {
 
       <footer className="site-footer">
         <div className="footer-container">
-          <span>
-            M&amp;D Segurança Eletrônica — Técnico Autônomo
-          </span>
+          <span>M&amp;D Segurança Eletrônica — Técnico Autônomo</span>
           <span>Sorocaba, SP</span>
         </div>
       </footer>

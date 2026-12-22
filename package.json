@@ -7,6 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
+    "format": "prettier --write \"**/*.{js,jsx,css,html,json}\"",
+    "format:check": "prettier --check \"**/*.{js,jsx,css,html,json}\"",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -23,6 +25,7 @@
     "@vitejs/devtools-vite": "^0.9.2",
     "@vitejs/plugin-react": "^6.3.1",
     "eslint": "^8.56.0",
+    "prettier": "^3.6.2",
     "vite": "^8.4.4"
   }
 }
